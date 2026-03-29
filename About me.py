@@ -1,0 +1,6 @@
+print("My name is Lamyero Baseet Akolade")
+print("I am 14 yeas old")
+print("My favorite color is blue, white, gold, and black")
+print("I live in the U.S")
+print("My favorite spot is Soccer")
+print("\nThis is all for my assingment")
